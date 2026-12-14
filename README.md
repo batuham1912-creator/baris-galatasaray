@@ -2,11 +2,15 @@
 
 Galatasaray sevgisini on iki tam ekran ve etkileşimli bölümle anlatan bağımsız taraftar sunumu. Bir kulüp resmî sitesi değildir.
 
-## V2 — Ultra deneyim
+## Stadyum sürümü
 
-12 sahne, 7 geçiş seçeneği, eşzamanlı giriş/çıkış animasyonu, parallax, ışıklar, parçacıklar, isteğe bağlı sentetik efekt sesi ve otomatik oynatma.
+[Sunumu aç](https://batuham1912-creator.github.io/baris-galatasaray/)
 
-Etkileşimler: tribün enerji sayacı, üç atışlık penaltı, üç soruluk test, forma stüdyosu, kupa kutlaması, kişisel taraftar kartı. Bölümler menüsü ile doğrudan sahneye geçilir.
+12 sahnede perspektifli kamera geçişleri, hareketli projektörler ve parçacıklar kullanılır. Ses düğmesiyle Web Audio üzerinden sentezlenen tribün, geçiş, vuruş ve kutlama efektleri açılır. Cihazın hareket tercihini değiştirmeden tam geçişleri denemek için Yönetim panelindeki hareket yoğunluğunu Ultra olarak kaydet.
+
+6. sahnede kaleci hareket ederken kalede bir noktaya tıkla veya dokun. Beş şut hakkın var. 9. sahnede sekiz karttan dört çift bul. Oyun sırasında etkileşim otomatik gösterimi durdurur.
+
+[Beş yıldızlı arma kaynağı](https://commons.wikimedia.org/wiki/File:Galatasaray_SK_football_logo.png) · Arma internet üzerinden yüklenir. Galatasaray markası kulübe aittir. Menü simgeleri satır içi SVG olarak çizildi.
 
 ## Demo
 
